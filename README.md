@@ -290,8 +290,8 @@ I built this with Claude Code (Anthropic) as a pair programmer, in a voice and c
 * Claude Code read the starter kit, scanned the CSV for every SOP breach to get ground truth for the tests,
   proposed the design (SOPs as code, no framework, memory built from tool results), wrote the code and
   tests, and set up Docker.
-* I reviewed each part, ran it, and had it explain the agent loop, the context strategy and the grounding
-  check until I could explain and change them myself.
+* I had it explain the code file by file and trace a real question through every function, so that I can
+  explain the agent loop, the context strategy and the grounding check myself.
 
 ## Time log
 
