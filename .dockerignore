@@ -1,0 +1,9 @@
+.venv
+state
+tests
+scripts
+.pytest_cache
+**/__pycache__
+*.md
+!data/**/*.md
+.git
