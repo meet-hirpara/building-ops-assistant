@@ -1,0 +1,46 @@
+[
+  {
+    "building_id": "GIFT-T1",
+    "name": "Tower 1",
+    "type": "commercial office",
+    "floors": 28,
+    "gross_area_m2": 62000,
+    "facility_manager": "Priya Shah",
+    "hvac_team": "HVAC-North",
+    "plumbing_team": "PLB-1",
+    "commissioned": "2015"
+  },
+  {
+    "building_id": "GIFT-T2",
+    "name": "Tower 2",
+    "type": "commercial office",
+    "floors": 29,
+    "gross_area_m2": 64500,
+    "facility_manager": "Rahul Mehta",
+    "hvac_team": "HVAC-North",
+    "plumbing_team": "PLB-1",
+    "commissioned": "2016"
+  },
+  {
+    "building_id": "GIFT-R1",
+    "name": "Riverfront Residences",
+    "type": "residential",
+    "floors": 22,
+    "gross_area_m2": 41000,
+    "facility_manager": "Ananya Iyer",
+    "hvac_team": "HVAC-South",
+    "plumbing_team": "PLB-2",
+    "commissioned": "2021"
+  },
+  {
+    "building_id": "GIFT-D1",
+    "name": "Data Centre 1",
+    "type": "data centre",
+    "floors": 4,
+    "gross_area_m2": 18000,
+    "facility_manager": "Vikram Desai",
+    "hvac_team": "HVAC-Critical",
+    "plumbing_team": "PLB-2",
+    "commissioned": "2019"
+  }
+]
