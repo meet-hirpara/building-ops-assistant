@@ -14,7 +14,7 @@ POST /chat  {"session_id": "ops-1", "message": "Was anything wrong with the chil
 You need Docker Desktop, or Docker Engine with Compose v2, and about 6 GB of free disk. No GPU is needed.
 
 ```bash
-git clone <this repo> && cd gift-ops-assistant
+git clone https://github.com/meet-hirpara/building-ops-assistant && cd building-ops-assistant
 docker compose up --build
 ```
 
